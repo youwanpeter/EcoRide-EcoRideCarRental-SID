@@ -1,0 +1,13 @@
+sid\ecoride\SID_App.class
+sid\ecoride\SID_Customer.class
+sid\ecoride\SID_DataStore.class
+sid\ecoride\SID_Availability.class
+sid\ecoride\SID_Booking.class
+sid\ecoride\SID_PricingService.class
+sid\ecoride\SID_PriceBreakdown.class
+sid\ecoride\SID_Vehicle.class
+sid\ecoride\SID_Invoice.class
+sid\ecoride\SID_InventoryService.class
+sid\ecoride\SID_BookingService.class
+sid\ecoride\SID_Category.class
+sid\ecoride\SID_BookingStatus.class
